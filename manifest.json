@@ -9,6 +9,14 @@
     "category": "General",
     "versions": [
       {
+        "version": "0.7.19.0",
+        "changelog": "- Fix TV remote navigation that could get stuck at the closed Series viewing section on newer browsers.\n\n[Details](https://github.com/MajorSchloch/jellyfin-plugin-watchguard/blob/master/docs/releases/v0.7.19.md)",
+        "targetAbi": "12.2.0.0",
+        "sourceUrl": "https://github.com/MajorSchloch/jellyfin-plugin-watchguard/releases/download/v0.7.19/Jellyfin.Plugin.WatchGuard-v0.7.19.zip",
+        "checksum": "769dc4b8a542e08930e6d897d898fd35",
+        "timestamp": "2026-12-10T12:39:50Z"
+      },
+      {
         "version": "0.7.18.0",
         "changelog": "- Animate TV Watchlists focus and blur with the same zoom duration and easing as native Favorites.\n- Keep the existing focused size and respect reduced-motion preferences.\n\n[Details](https://github.com/MajorSchloch/jellyfin-plugin-watchguard/blob/master/docs/releases/v0.7.18.md)",
         "targetAbi": "12.2.0.0",
