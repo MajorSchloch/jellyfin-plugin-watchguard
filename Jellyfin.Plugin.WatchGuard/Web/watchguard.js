@@ -1781,6 +1781,8 @@ function createServerAdapter(ask, log, check, contextValid, dependencies) {
         .watchguard-status-icons [class*="watchguard-state-"] {color:var(--wg-accent)}
         .watchguard-series-activity,.watchguard-series-activity>summary {border-radius:.7rem}
         .watchguard-series-activity {width:100%;box-sizing:border-box;border:1px solid #ffffff24;background:#ffffff03;overflow:hidden}
+        /* Closed details can retain child geometry in newer Chromium. Keep hidden controls out of native directional navigation. */
+        .watchguard-series-activity:not([open])>:not(summary) {display:none!important}
         .watchguard-series-activity summary {cursor:pointer;padding:.8rem 1rem;min-height:2.75rem;box-sizing:border-box;line-height:1.7;overflow-wrap:anywhere}
         .watchguard-series-activity summary::marker {color:#aab4bf}
         /* Inset shadow follows the heading radius in Chromium 79 without clipping or focusing the whole open section. */

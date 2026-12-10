@@ -205,6 +205,17 @@ module.exports=async(page,fixture,output,old=false,baseline=false)=>{
                 row.arrows.push(await page.evaluate(()=>({tag:document.activeElement.tagName,class:document.activeElement.className})));
             }
             assert(await page.$eval(selector,e=>document.activeElement===e),'Down/Tab reaches the detail disclosure');
+            if(!baseline) {
+                // Closed details can retain descendant geometry in newer engines.
+                // Native directional navigation must reach the visible controls
+                // below the panel instead of repeatedly trying a hidden extras button.
+                row.closedDescendants=await page.$$eval('.watchguard-series-activity button',buttons=>buttons.map(e=>({text:e.textContent,rect:e.getBoundingClientRect().toJSON()})));
+                assert(row.closedDescendants.length>0,'Closed-panel fixture contains a real extras button');
+                await page.keyboard.press(layout==='tv'?'ArrowDown':'Tab');
+                row.closedOnward=await page.evaluate(()=>{const e=document.activeElement;return {tag:e.tagName,class:e.className,inside:!!e.closest('.watchguard-series-activity'),detail:!!e.closest('#itemDetailPage:not(.hide)'),rect:e.getBoundingClientRect().toJSON()};});
+                assert(!row.closedOnward.inside&&row.closedOnward.detail&&row.closedOnward.rect.width>0&&row.closedOnward.rect.height>0,'Down/Tab leaves the closed detail disclosure for visible native controls');
+                await page.focus(selector);
+            }
             row.detail=await state(selector);
             const focused=await crop(selector,layout+'-detail-crop-focus');
             await page.screenshot({path:path.join(output,layout+'-detail-focus.png')});
