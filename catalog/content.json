@@ -256,6 +256,12 @@
         "Keep the existing focused size and respect reduced-motion preferences."
       ],
       "documentation": "https://github.com/MajorSchloch/jellyfin-plugin-watchguard/blob/master/docs/releases/v0.7.18.md"
+    },
+    "0.7.19.0": {
+      "summary": [
+        "Fix TV remote navigation that could get stuck at the closed Series viewing section on newer browsers."
+      ],
+      "documentation": "https://github.com/MajorSchloch/jellyfin-plugin-watchguard/blob/master/docs/releases/v0.7.19.md"
     }
   }
 }
