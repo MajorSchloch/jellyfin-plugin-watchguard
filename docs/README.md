@@ -16,7 +16,9 @@ Published v0.7.16: [TV focus correction](tv-focus-v0716.md), [preparation record
 
 Published v0.7.17: [TV focus polish](tv-focus-v0717.md), [preparation record](release-v0717.md).
 
-Unpublished v0.7.18: [TV tab animation](tv-tab-animation.md), [preparation record](release-v0718.md).
+Published v0.7.18: [TV tab animation](tv-tab-animation.md), [preparation record](release-v0718.md).
+
+Unpublished v0.7.19: [series-detail remote navigation](series-tv-navigation.md), [preparation record](release-v0719.md).
 
 Unpublished compatibility work: [older browsers, Chromium 79 validation and TV test procedure](browser-compatibility.md).
 

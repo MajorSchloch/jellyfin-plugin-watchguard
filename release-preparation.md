@@ -1,8 +1,8 @@
-# WatchGuard v0.7.18 preparation
+# WatchGuard v0.7.19 preparation
 
-Unpublished presentation patch for the TV Watchlists zoom animation on focus and blur. See [behavior and browser validation](docs/tv-tab-animation.md), [release preparation](docs/release-v0718.md), and [publication copy](docs/releases/v0.7.18.md).
+Unpublished fix for remote Down navigation past the closed Series viewing section on newer browsers. See [behavior and browser validation](docs/series-tv-navigation.md), [release preparation](docs/release-v0719.md), and [publication copy](docs/releases/v0.7.19.md).
 
-The direct upgrade baseline is published v0.7.17. Published assets, catalog entries and historical evidence remain unchanged.
+The direct upgrade baseline is published v0.7.18. Published assets, catalog entries and historical evidence remain unchanged.
 
 After merge, the existing workflow automatically qualifies the exact master package under the [current policy](scripts/qualification-policy.json). Publication requires that sealed record and approval of the existing release environment. Branch checks do not authorize publication.
 
